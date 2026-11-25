@@ -1,8 +1,8 @@
 If you have found an issue with BACED please read this entry before reporting it.
 
 <p align="center">
-    <a href="https://github.com/Black-Templars-Team/BACED/raw/baced/docs/img/wiki/user/issue_flowchart.webp">
-        <img src="https://github.com/Black-Templars-Team/BACED/raw/baced/docs/img/wiki/user/issue_flowchart.webp" width="200" alt="Issue Flowchart"><br>
+    <a href="https://github.com/Black-Templars-Team/BACED/wiki/images/issue_flowchart.webp">
+        <img src="https://github.com/Black-Templars-Team/BACED/wiki/images/issue_flowchart.webp" width="200" alt="Issue Flowchart"><br>
         <i>Issue Flowchart - click to enlarge</i>
     </a>
 </p>
