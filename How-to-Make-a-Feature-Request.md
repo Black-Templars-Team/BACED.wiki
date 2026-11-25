@@ -1,6 +1,6 @@
 ### Background
 
-BACED is a fork of [ACE3](https://github.com/acemod/ACE3): it keeps ACE3 as its base and adds 40K-related patches on top. Features that belong to ACE3 in general are developed upstream, so please refrain from requesting them here. Use the [ACE3 issue tracker](https://github.com/acemod/ACE3/issues) for those instead.
+BACED is a patch mod for [ACE3](https://github.com/acemod/ACE3): it is loaded alongside ACE3 and replaces only the parts it changes for 40K. Features that belong to ACE3 in general are developed upstream, so please refrain from requesting them here. Use the [ACE3 issue tracker](https://github.com/acemod/ACE3/issues) for those instead.
 
 ### Requesting a feature
 
